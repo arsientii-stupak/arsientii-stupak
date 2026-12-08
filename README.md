@@ -22,7 +22,4 @@ Klick auf den Namen öffnet die Website, "Code" zeigt den Quellcode.
 ## Projekte zur Systemintegration
 
 - **[Hardware-Steckbrief meines PCs](https://github.com/arsientii-stupak/pc-hardware-steckbrief)** - Komponenten meines PCs, BIOS/UEFI und eine Checkliste zur Fehlersuche
-
-## In Arbeit
-
 - **[Testnetzwerk mit DHCP und DNS](https://github.com/arsientii-stupak/testnetzwerk-dhcp-dns)** - Linux-Server in VirtualBox mit DHCP und DNS, Fehlersuche im Netzwerk
