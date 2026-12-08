@@ -25,4 +25,4 @@ Klick auf den Namen öffnet die Website, "Code" zeigt den Quellcode.
 
 ## In Arbeit
 
-- Testnetzwerk mit VirtualBox (Windows und Linux, DHCP, DNS)
+- **[Testnetzwerk mit DHCP und DNS](https://github.com/arsientii-stupak/testnetzwerk-dhcp-dns)** - Linux-Server in VirtualBox mit DHCP und DNS, Fehlersuche im Netzwerk
